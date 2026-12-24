@@ -24,7 +24,7 @@ categories:
       - "documentation"
   - title: "🏎 Performance"
     label: "performance"
-change-template: "- $TITLE @$AUTHOR (#$NUMBER)"
+change-template: "- $CHANGE_TITLE @$CHANGE_AUTHOR (#$PR_NUMBER)"
 version-resolver:
   major:
     labels:
